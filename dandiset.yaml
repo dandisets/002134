@@ -15,9 +15,9 @@ assetsSummary:
   measurementTechnique:
   - name: analytical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 2427245799
-  numberOfFiles: 14
-  numberOfSubjects: 14
+  numberOfBytes: 4537889598
+  numberOfFiles: 36
+  numberOfSubjects: 36
   schemaKey: AssetsSummary
   species:
   - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
