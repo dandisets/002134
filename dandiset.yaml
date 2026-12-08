@@ -3,7 +3,9 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
-about: []
+about:
+- name: semilunar nucleus
+  schemaKey: Anatomy
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
@@ -109,7 +111,11 @@ description: This dataset contains electrophysiological recordings, microscopy i
   and associated metadata supporting the findings that neurons in SLN, a relay station
   between the auditory cortex to the MNTB, are highly excitable and group I mGluRs
   further enhance their excitability.
-ethicsApproval: []
+ethicsApproval:
+- contactPoint:
+    schemaKey: ContactPoint
+  identifier: 25-07-427
+  schemaKey: EthicsApproval
 id: DANDI:002134/draft
 identifier: DANDI:002134
 keywords:
@@ -124,7 +130,12 @@ name: Semilunar nucleus neurons are highly excitable and potentiated by group I 
   to drive descending excitation to the mouse MNTB
 protocol:
 - https://pubmed.ncbi.nlm.nih.gov/42993581/
-relatedResource: []
+relatedResource:
+- identifier: 'doi: 10.1113/JP291775'
+  name: Semilunar nucleus neurons are highly excitable and potentiated by group I
+    mGluRs to drive descending excitation to the mouse MNTB
+  relation: dcite:IsPublishedIn
+  schemaKey: Resource
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
