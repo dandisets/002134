@@ -3,9 +3,15 @@
 # and obtained from the dandiarchive.
 '@context': 
   https://raw.githubusercontent.com/dandi/schema/master/releases/0.7.0/context.json
+about: []
 access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
+acknowledgement: We are grateful for Professor Laura Busse’s support and facility
+  sharing. We thank Dr. Héctor Rincón for helpful discussion, especially on the anatomical
+  identification of the SLN. We also thank Melissa Bornovali and Dr. Ben-Zheng Li
+  for assistance in data analysis, and Dr. Olga Alexandrova for assistance with immunolabeling
+  and confocal imaging.
 assetsSummary:
   approach: []
   dataStandard:
@@ -25,9 +31,11 @@ assetsSummary:
     schemaKey: SpeciesType
   variableMeasured:
   - ProcessingModule
-citation: Lu, Yong (2026) Semilunar nucleus neurons are highly excitable and potentiated
-  by group I mGluRs to drive descending excitation to the mouse MNTB (Version draft)
-  [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002134/draft
+citation: Lu, Yong; Wang, Huimei; Wang, Xiaoyu; Alquraish, Danah; Wang, Yuan; Sumser,
+  Anton; Lao, Chu; Markkula, Oskar; Cai, Lin; Kopp-Scheinpflug, Conny; National Institute
+  of Health; National Institutes of Health (2026) Semilunar nucleus neurons are highly
+  excitable and potentiated by group I mGluRs to drive descending excitation to the
+  mouse MNTB (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/002134/draft
 contributor:
 - affiliation: []
   email: ylu@neomed.edu
@@ -36,21 +44,92 @@ contributor:
   roleName:
   - dcite:ContactPerson
   schemaKey: Person
+- includeInCitation: true
+  name: Wang, Huimei
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Wang, Xiaoyu
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Alquraish, Danah
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Wang, Yuan
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Sumser, Anton
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Lao, Chu
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Markkula, Oskar
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Cai, Lin
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: 0000-0002-8083-6232
+  includeInCitation: true
+  name: Kopp-Scheinpflug, Conny
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- awardNumber: R01DC022539
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: true
+  name: National Institute of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: R56DC016054
+  identifier: https://ror.org/01cwqze88
+  includeInCitation: true
+  name: National Institutes of Health
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
 dateCreated: '2026-12-07T15:18:39.276375+00:00'
 description: This dataset contains electrophysiological recordings, microscopy images,
   and associated metadata supporting the findings that neurons in SLN, a relay station
   between the auditory cortex to the MNTB, are highly excitable and group I mGluRs
   further enhance their excitability.
+ethicsApproval: []
 id: DANDI:002134/draft
 identifier: DANDI:002134
+keywords:
+- intrinsic excitability, EPSC, medial nucleus of the trapezoid body, metabotropic
+  glutamate receptor, non-calyceal input, patch clamp electrophysiology, semilunar
+  nucleus
 license:
 - spdx:CC-BY-4.0
 manifestLocation:
 - https://api.dandiarchive.org/api/dandisets/002134/versions/draft/assets/
 name: Semilunar nucleus neurons are highly excitable and potentiated by group I mGluRs
   to drive descending excitation to the mouse MNTB
+protocol:
+- https://pubmed.ncbi.nlm.nih.gov/42993581/
+relatedResource: []
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.7.0
+studyTarget:
+- To investigate the physiology and connectivity of semilunar nucleus in mice.
 url: https://dandiarchive.org/dandiset/002134/draft
 version: draft
+wasGeneratedBy: []
